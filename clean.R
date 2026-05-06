@@ -116,7 +116,7 @@ library(patchwork)
 df_export <- df_clean |>
   select(-event_start)
 
-write_csv(df_export, "outputs/zostera_cleaned_3sites.csv")
+write_csv(df_export, "zostera_cleaned_for_workshop.csv")
 
 
 # --- Build plot objects (so we can re-use them in PDFs) --------------------
